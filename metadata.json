@@ -1,0 +1,6 @@
+{
+  "name": "La Vraie Valeur",
+  "description": "Une interface minimaliste et élégante célébrant la force du silence, de la discipline et de la persévérance à travers une pensée inspirante.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
